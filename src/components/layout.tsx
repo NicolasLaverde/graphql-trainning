@@ -1,4 +1,4 @@
-import React, {PropsWithChildren} from 'react';
+import type { PropsWithChildren } from 'react';
 import { Header, Footer } from '../components';
 import styled from '@emotion/styled';
 import { widths, unit } from '../styles';
@@ -12,7 +12,7 @@ interface LayoutProps {
  * Layout renders the full page content:
  * with header, Page container and footer
  */
-const Layout: React.FC<PropsWithChildren<LayoutProps>> = ({ fullWidth, children, grid }) => {
+const Layout = ({ fullWidth, children, grid }: PropsWithChildren<LayoutProps>) => {
   return (
     <>
       <Header />

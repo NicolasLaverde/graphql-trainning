@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from '@emotion/styled';
 import { colors, widths } from '../styles';
 import useWindowDimensions from '../utils/useWindowDimensions';
@@ -11,7 +10,7 @@ import MarkDown from './md-content';
  * Module Detail renders content of a given module:
  * Video player, modules navigation and markdown content
  */
-const ModuleDetail: React.FC<{track: any, module: any}> = ({ track, module }) => {
+const ModuleDetail = ({ track, module }: {track: any, module: any}) => {
   const { videoUrl, title, content } = module;
   const { width } = useWindowDimensions();
 

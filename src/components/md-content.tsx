@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from '@emotion/styled';
 import { colors } from '../styles';
 import ReactMarkdown from 'react-markdown';
@@ -6,7 +5,7 @@ import ReactMarkdown from 'react-markdown';
 /**
  * Markdown component is a simple style wrapper for markdown content used across our app
  */
-const MarkDown: React.FC<{ content?: string | null }> = ({ content }) => {
+const MarkDown = ({ content }: { content?: string | null }) => {
   return <StyledMarkdown children={content} />;
 };
 

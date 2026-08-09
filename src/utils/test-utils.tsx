@@ -1,11 +1,11 @@
-import React, { ComponentProps } from 'react';
+import type { ComponentProps, ReactElement } from 'react';
 import { render } from '@testing-library/react';
 import { BrowserRouter } from 'react-router-dom'
 import '@testing-library/jest-dom/extend-expect';
 import { MockedProvider } from '@apollo/client/testing';
 
 const renderApollo = (
-  node: React.ReactElement,
+  node: ReactElement,
   { mocks, addTypename, defaultOptions, cache, resolvers, ...options }: Pick<ComponentProps<typeof MockedProvider>, 'mocks' | 'addTypename' | 'defaultOptions' | 'cache' | 'resolvers'>
 ) => {
   return render(

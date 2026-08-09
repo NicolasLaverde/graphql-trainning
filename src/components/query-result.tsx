@@ -1,4 +1,4 @@
-import React, { PropsWithChildren} from 'react';
+import type { PropsWithChildren, ReactElement } from 'react';
 import styled from '@emotion/styled';
 import { LoadingSpinner } from '@apollo/space-kit/Loaders/LoadingSpinner';
 import { ApolloError } from '@apollo/client'
@@ -14,7 +14,7 @@ interface QueryResultProps {
  * Query Results conditionally renders Apollo useQuery hooks states:
  * loading, error or its children when data is ready
  */
-const QueryResult: React.FC<PropsWithChildren<QueryResultProps>> = ({ loading, error, data, children }): React.ReactElement<any, any> | null => {
+const QueryResult = ({ loading, error, data, children }: PropsWithChildren<QueryResultProps>): ReactElement | null => {
   if (error) {
     return <p>ERROR: {error.message}</p>;
   }

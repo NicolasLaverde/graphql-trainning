@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from '@emotion/styled';
 import {
   colors,
@@ -18,7 +17,7 @@ import MarkDown from './md-content';
  * author, length, number of views, modules list, among other things.
  * It provides access to the first module of the track.
  */
-const TrackDetail: React.FC<{track: any}> = ({track}) => {
+const TrackDetail = ({track}: {track: any}) => {
   const {
     title,
     description,
